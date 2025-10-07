@@ -1,0 +1,10 @@
+{
+    "name": "WindAngleAutopilot",
+    "version_number": "0.3.0",
+    "website_url": "https://github.com/yourusername/WindAngleAutopilot",
+    "description": "Autopilot that holds a target wind angle with PID control. Includes auto-tack/jibe feature.",
+    "dependencies": [
+      "BepInEx-BepInExPack-5.4.2100",
+      "App24-SailwindModdingHelper-2.1.1"
+    ]
+}
